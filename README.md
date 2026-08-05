@@ -49,8 +49,6 @@ func main() {
 
 > Passionate backend engineer with 16+ years building scalable, high-performance systems. Experienced in distributed architecture, event-driven design, and delivering software that generates real impact — from greenfield services to refactoring complex legacy systems at scale.
 
-**Open to:** Senior / Staff Backend roles · Go-first engineering teams · Distributed Systems challenges · Remote opportunities
-
 ---
 
 ## 🛠️ Tech Stack
@@ -79,28 +77,6 @@ func main() {
 ![REST](https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![TDD](https://img.shields.io/badge/TDD-6DB33F?style=flat-square&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=lucasfdcampos&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=1a1b27&title_color=00ADD8&icon_color=00ADD8"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasfdcampos&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=00ADD8"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=lucasfdcampos&theme=tokyonight&hide_border=true&background=1a1b27&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8)](https://streak-stats.demolab.com/?user=lucasfdcampos)
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-[![Lucas's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=lucasfdcampos&bg_color=1a1b27&color=00ADD8&line=00ADD8&point=ffffff&area=true&hide_border=true&radius=6)](https://github.com/lucasfdcampos)
 
 ---
 
