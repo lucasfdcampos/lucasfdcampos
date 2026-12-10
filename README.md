@@ -13,7 +13,7 @@
 
 ---
 
-Backend engineer with 16+ years shipping systems that survive production — not just pass code review.
+Backend engineer with 17+ years shipping systems that survive production — not just pass code review.
 
 My main tools are **Go** and **Node.js**. I design microservices, event-driven architectures, and distributed systems with an eye for what still makes sense two years from now, when the team has changed and the traffic has tripled.
 
