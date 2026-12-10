@@ -17,6 +17,8 @@ Backend engineer with 16+ years building production systems, from fiscal ERPs to
 
 I like working closely with teams: pairing, reviewing, mentoring, and leaving the codebase cleaner than I found it.
 
+I integrate LLMs into backend services in Go and use AI-assisted development daily, with a focus on reliability over novelty.
+
 **Stack:** Go · Node.js · PostgreSQL · MongoDB · Redis · Kafka · RabbitMQ · Docker · Kubernetes · AWS
 
 *Open to senior and staff backend opportunities · Remote*
