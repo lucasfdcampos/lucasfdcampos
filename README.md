@@ -45,11 +45,6 @@ Technical lead on backend squads delivering for large Brazilian banks.
 **Messaging:** Kafka · RabbitMQ · Amazon SQS
 **Infra:** Docker · Kubernetes · AWS · GitHub Actions
 
-## Education & Certifications
-
-- Universidade Estadual de Maringá
-- GenAI Academy: Yellow Belt Level 2 for Developers · NTT DATA
-
 ---
 
 *Open to senior and staff backend opportunities · Remote*
